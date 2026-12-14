@@ -3,6 +3,7 @@
 """
 Neural network compression of the polyconvex envelope of the Saint Venant-Kirchhoff energy density with determinant constraint in three spatial dimensions.
 The reference envelope is computed beforehand by SVPC LP (https://github.com/TmNmr/SVPC).
+The datasets are stored in the Zenodo record (DOI: 10.5281/zenodo.25187941) https://doi.org/10.5281/zenodo.25187941 .
 Networks with softplus activations (beta = 20).
 
 set TRAIN = True to retrain the networks instead of loading the trained ones from the models folder

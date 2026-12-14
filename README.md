@@ -26,6 +26,11 @@ An isotropic energy density $W(F) = \Phi(\nu(F))$ is characterised by a function
 
 All scripts use `polyenv_compression.py` (networks, training, evaluation) and `examples.py` (energy densities, analytical envelopes, loading of the SVPC LP data). The trained networks are stored in `models/`. Claude Opus (Anthropic) was used to improve the organisation and readability of the code. 
 
+## Learning datasets
+
+The learning datasets for the Saint Venant–Kirchhoff and damage examples were generated using the SVPC LP algorithm and are archived on Zenodo: [Zenodo record (DOI: 10.5281/zenodo.25187941)](https://doi.org/10.5281/zenodo.25187941).
+
+
 ## Usage
 
 ```

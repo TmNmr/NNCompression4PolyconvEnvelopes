@@ -6,7 +6,8 @@ energy density of the isotropic damage model in two spatial dimensions, Saint Ve
 Function depending on the internal variable alpha_k. 
 The networks compress the polyconvex envelope of the normalised function Phi_tilde; the envelope of Phi
 is recovered by adding the shift Phi_shift. 
-The reference envelopes are computed beforehand by SVPC LP (https://github.com/TmNmr/SVPC), see data/.
+The reference envelopes are computed beforehand by SVPC LP (https://github.com/TmNmr/SVPC).
+The datasets are stored in the Zenodo record (DOI: 10.5281/zenodo.25187941) https://doi.org/10.5281/zenodo.25187941 .
 
 set TRAIN = True to retrain the networks instead of loading the trained ones from the models folder
 
